@@ -1,0 +1,41 @@
+
+function mostrarAviso() {
+    alert(
+        "¡Gracias por visitar INKVERSE! Esta función estará disponible próximamente."
+    );
+}
+
+// BUSCADOR DE CÓMICS
+
+const buscador = document.getElementById("buscador");
+
+const comics = document.querySelectorAll(".comic");
+
+const mensaje = document.getElementById("sin-resultados");
+
+buscador.addEventListener("input", function() {
+
+    const texto = buscador.value.toLowerCase();
+
+    let encontrados = 0;
+
+    comics.forEach(function(comic) {
+
+        const titulo = comic.textContent.toLowerCase();
+
+        if (titulo.includes(texto)) {
+
+            comic.style.display = "block";
+            encontrados++;
+
+        } else {
+
+            comic.style.display = "none";
+
+        }
+
+    });
+
+    mensaje.hidden = encontrados > 0;
+
+});
