@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>INKVERSE | Cómics Independientes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <a href="#" class="logo">INK<span>VERSE</span></a>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#biblioteca">Biblioteca</a>
+            <a href="#creadores">Creadores</a>
+        </nav>
+
+        <button class="boton-login" onclick="mostrarAviso()">
+            Iniciar sesión
+        </button>
+    </header>
+
+    <main>
+
+        <section class="presentacion" id="inicio">
+
+            <p class="etiqueta">EL HOGAR DEL CÓMIC INDEPENDIENTE</p>
+
+            <h1>
+                CADA HISTORIA<br>
+                MERECE SER CONTADA.
+            </h1>
+
+            <p class="descripcion">
+                Descubre historias originales, conoce nuevos artistas
+                y comparte tus propios cómics con el mundo.
+            </p>
+
+            <a href="#biblioteca" class="boton-principal">
+                Explorar cómics
+            </a>
+
+        </section>
+
+        <section class="biblioteca" id="biblioteca">
+
+            <div class="titulo-seccion">
+                <div>
+                    <p class="etiqueta">DESCUBRE NUEVAS HISTORIAS</p>
+                    <h2>Últimos lanzamientos</h2>
+                </div>
+            </div>
+
+            <input
+                type="search"
+                id="buscador"
+                placeholder="Buscar un cómic..."
+            >
+
+            <div class="comics" id="lista-comics">
+
+                <article class="comic">
+                    <div class="portada portada-uno">
+                        <span>SCI-FI</span>
+                        <h3>THE LAST<br>SIGNAL</h3>
+                        <small>UNA HISTORIA ORIGINAL</small>
+                    </div>
+                    <h3>The Last Signal</h3>
+                    <p>Ciencia ficción · Autor de prueba</p>
+                </article>
+
+                <article class="comic">
+                    <div class="portada portada-dos">
+                        <span>HORROR</span>
+                        <h3>THE<br>HOLLOW</h3>
+                        <small>UNA HISTORIA ORIGINAL</small>
+                    </div>
+                    <h3>The Hollow</h3>
+                    <p>Terror · Autor de prueba</p>
+                </article>
+
+                <article class="comic">
+                    <div class="portada portada-tres">
+                        <span>FANTASY</span>
+                        <h3>CRIMSON<br>MOON</h3>
+                        <small>UNA HISTORIA ORIGINAL</small>
+                    </div>
+                    <h3>Crimson Moon</h3>
+                    <p>Fantasía · Autor de prueba</p>
+                </article>
+
+            </div>
+
+            <p id="sin-resultados" hidden>
+                No encontramos cómics con ese nombre.
+            </p>
+
+        </section>
+
+        <section class="creadores" id="creadores">
+            <h2>¿Eres creador?</h2>
+            <p>
+                Tu próxima historia podría encontrar aquí a sus lectores.
+            </p>
+            <button onclick="mostrarAviso()">
+                Próximamente: publicar un cómic
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <a href="#" class="logo">INK<span>VERSE</span></a>
+        <p>Una plataforma para historias independientes.</p>
+        <small>© 2026 INKVERSE · Proyecto en desarrollo</small>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
