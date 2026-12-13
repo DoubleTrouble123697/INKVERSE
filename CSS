@@ -1,0 +1,251 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101014;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    min-height: 75px;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background: #19191f;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #e34b5d;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ccccd4;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #e34b5d;
+}
+
+button, .boton-principal {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.boton-login {
+    background: #e34b5d;
+    color: white;
+}
+
+/* PRESENTACIÓN */
+
+.presentacion {
+    padding: 90px 8%;
+    background:
+        radial-gradient(circle at 80% 40%, #50202d, transparent 40%),
+        #202027;
+}
+
+.etiqueta {
+    color: #e34b5d;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.presentacion h1 {
+    font-size: clamp(34px, 7vw, 65px);
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+.descripcion {
+    color: #c1c1ca;
+    max-width: 480px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.boton-principal {
+    display: inline-block;
+    background: #e34b5d;
+    color: white;
+}
+
+/* BIBLIOTECA */
+
+.biblioteca {
+    padding: 65px 8%;
+}
+
+.titulo-seccion h2,
+.creadores h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+#buscador {
+    width: 100%;
+    max-width: 450px;
+    padding: 14px;
+    margin-bottom: 30px;
+    background: #202027;
+    border: 1px solid #44444d;
+    border-radius: 7px;
+    color: white;
+    font-size: 15px;
+}
+
+.comics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 25px;
+}
+
+.comic {
+    min-width: 0;
+}
+
+.portada {
+    aspect-ratio: 2 / 3;
+    border-radius: 8px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.portada span {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.portada h3 {
+    font-size: clamp(22px, 4vw, 32px);
+    line-height: 1;
+    overflow-wrap: anywhere;
+}
+
+.portada small {
+    font-size: 9px;
+}
+
+.portada-uno {
+    background: linear-gradient(145deg, #174a75, #111827);
+}
+
+.portada-dos {
+    background: linear-gradient(145deg, #7a1d29, #171018);
+}
+
+.portada-tres {
+    background: linear-gradient(145deg, #74411c, #201329);
+}
+
+.comic > h3 {
+    margin-bottom: 7px;
+    font-size: 17px;
+}
+
+.comic > p {
+    color: #aaaab5;
+    font-size: 12px;
+}
+
+/* CREADORES */
+
+.creadores {
+    padding: 60px 8%;
+    text-align: center;
+    background: #1c1c24;
+}
+
+.creadores p {
+    color: #c1c1ca;
+    margin-bottom: 25px;
+}
+
+.creadores button {
+    background: #e34b5d;
+    color: white;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    padding: 35px 8%;
+    text-align: center;
+    background: #09090c;
+}
+
+footer p {
+    color: #aaaab5;
+    margin: 12px 0;
+}
+
+footer small {
+    color: #777783;
+}
+
+/* TELÉFONOS */
+
+@media (max-width: 600px) {
+
+    .encabezado {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .presentacion {
+        padding: 65px 7%;
+    }
+
+    .biblioteca {
+        padding: 45px 7%;
+    }
+
+    .comics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+}
